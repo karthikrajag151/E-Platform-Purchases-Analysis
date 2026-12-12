@@ -1,4 +1,4 @@
-# E-Platform-Purchases-Analysis# 📚 E-Learning Platform Purchases Analysis Using MySQL
+# 📚 E-Learning Platform Purchases Analysis Using MySQL
 
 ## 📌 Project Overview
 
